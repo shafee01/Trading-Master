@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ml" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<title>TradeMaster Malayalam Academy</title>
+<meta name="claude:search" content="A trading course in Malayalam and English, from absolute beginner to professional level: charts, technical analysis, smart money concepts, risk and psychology. Lessons have charts, interactive exercises and quizzes, with a practice trading simulator, calculators, glossary and progress tracking. Dark dashboard look with a lesson sidebar.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Malayalam:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<header id="top">
+  <button id="menu" class="icon" aria-label="Menu" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="#home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M7 4v20M14 7v17M21 2v18" stroke="currentColor" stroke-width="1.6"/><rect x="4.5" y="11" width="5" height="9" rx="1"/><rect x="11.5" y="10" width="5" height="8" rx="1" class="r"/><rect x="18.5" y="5" width="5" height="10" rx="1"/></svg><span>TradeMaster<small>മലയാളം Academy</small></span></a>
+  <div class="search">
+    <input id="q" type="search" autocomplete="off" aria-label="Search lessons and terms" aria-controls="hits">
+    <div id="hits" hidden></div>
+  </div>
+  <div class="seg" id="lang" role="group" aria-label="Language">
+    <button data-l="ml">മലയാളം</button><button data-l="en">English</button><button data-l="bi">Bilingual</button>
+  </div>
+  <button id="mode" class="icon" aria-label="Dark or light mode"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+</header>
+<nav id="side" aria-label="Course"></nav>
+<div id="veil" hidden></div>
+<main id="main" tabindex="-1"></main>
+<script src="js/charts.js"></script>
+<script src="js/core.js"></script>
+<script src="js/data/level1a.js"></script>
+<script src="js/data/level1b.js"></script>
+<script src="js/data/level2a.js"></script>
+<script src="js/data/level2b.js"></script>
+<script src="js/data/level3.js"></script>
+<script src="js/data/level4.js"></script>
+<script src="js/data/level5.js"></script>
+<script src="js/data/level6.js"></script>
+<script src="js/exercises.js"></script>
+<script src="js/simulator.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
